@@ -3428,6 +3428,11 @@
   "gh_url": "https://notofonts.github.io/egyptian-hieroglyphs",
   "issues": [
    {
+    "number": 25,
+    "title": "Stacking Proposal: automatic stacking of plain hieroglyphic text for two low symbols",
+    "url": "https://github.com/notofonts/egyptian-hieroglyphs/issues/25"
+   },
+   {
     "number": 21,
     "title": "Let\u2019s invent some distinct beard for foreigners?",
     "url": "https://github.com/notofonts/egyptian-hieroglyphs/issues/21"
