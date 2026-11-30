@@ -4353,8 +4353,13 @@
   "families_count": 1,
   "gh_url": "https://notofonts.github.io/egyptian-hieroglyphs",
   "has_releases": true,
-  "issue_count": 9,
+  "issue_count": 10,
   "issues": [
+   {
+    "number": 26,
+    "title": "Add automatic pair stacking for two half block symbols ",
+    "url": "https://github.com/notofonts/egyptian-hieroglyphs/pull/26"
+   },
    {
     "number": 25,
     "title": "Stacking Proposal: automatic stacking of plain hieroglyphic text for two low symbols",
@@ -13996,8 +14001,13 @@
   "families_count": 1,
   "gh_url": "https://notofonts.github.io/mongolian",
   "has_releases": true,
-  "issue_count": 4,
+  "issue_count": 5,
   "issues": [
+   {
+    "number": 58,
+    "title": "<U+1820 + MVS + U+1820> is rendered incorrectly",
+    "url": "https://github.com/notofonts/mongolian/issues/58"
+   },
    {
     "number": 57,
     "title": "Noto Sans Mongolian 3.103 hinted \u2014 Mongolian text appears left of center in vertical mixed-script editing",
