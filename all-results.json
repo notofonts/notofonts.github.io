@@ -1583,6 +1583,13 @@
  },
  {
   "closedAt": null,
+  "createdAt": "2026-11-28T15:08:24Z",
+  "repo": "egyptian-hieroglyphs",
+  "tier": 4,
+  "url": "https://github.com/notofonts/egyptian-hieroglyphs/issues/25"
+ },
+ {
+  "closedAt": null,
   "createdAt": "2018-11-16T20:41:38Z",
   "repo": "elbasan",
   "tier": 5,
@@ -4737,6 +4744,13 @@
   "repo": "mongolian",
   "tier": 3,
   "url": "https://github.com/notofonts/mongolian/issues/57"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-11-29T03:07:27Z",
+  "repo": "mongolian",
+  "tier": 3,
+  "url": "https://github.com/notofonts/mongolian/issues/58"
  },
  {
   "closedAt": "2024-08-15T12:36:05Z",
