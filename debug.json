@@ -4353,18 +4353,8 @@
   "families_count": 1,
   "gh_url": "https://notofonts.github.io/egyptian-hieroglyphs",
   "has_releases": true,
-  "issue_count": 10,
+  "issue_count": 8,
   "issues": [
-   {
-    "number": 26,
-    "title": "Add automatic pair stacking for two half block symbols ",
-    "url": "https://github.com/notofonts/egyptian-hieroglyphs/pull/26"
-   },
-   {
-    "number": 25,
-    "title": "Stacking Proposal: automatic stacking of plain hieroglyphic text for two low symbols",
-    "url": "https://github.com/notofonts/egyptian-hieroglyphs/issues/25"
-   },
    {
     "number": 21,
     "title": "Let\u2019s invent some distinct beard for foreigners?",
