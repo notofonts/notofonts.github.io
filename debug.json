@@ -4007,8 +4007,13 @@
   "families_count": 2,
   "gh_url": "https://notofonts.github.io/devanagari",
   "has_releases": true,
-  "issue_count": 13,
+  "issue_count": 14,
   "issues": [
+   {
+    "number": 76,
+    "title": "Dogri (doi): language-specific forms for the tone mark \u02bc, \u0939\u094d + consonant and \u0930\u094d\u0939 (DGR / DGO)",
+    "url": "https://github.com/notofonts/devanagari/issues/76"
+   },
    {
     "number": 72,
     "title": "Use number values for per-master UI positioning rules",
