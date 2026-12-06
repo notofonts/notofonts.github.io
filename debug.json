@@ -11165,8 +11165,13 @@
   "families_count": 4,
   "gh_url": "https://notofonts.github.io/latin-greek-cyrillic",
   "has_releases": true,
-  "issue_count": 167,
+  "issue_count": 168,
   "issues": [
+   {
+    "number": 590,
+    "title": "sha256:1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
+    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/590"
+   },
    {
     "number": 589,
     "title": "Noto Sans Mono: U+25CD is 2x too large, and Geometric Shapes mix 1-cell and 2-cell widths",
@@ -13365,8 +13370,13 @@
   "families_count": 1,
   "gh_url": "https://notofonts.github.io/math",
   "has_releases": true,
-  "issue_count": 17,
+  "issue_count": 18,
   "issues": [
+   {
+    "number": 112,
+    "title": "Request to incorporate recent improvements from Lisnoti",
+    "url": "https://github.com/notofonts/math/issues/112"
+   },
    {
     "number": 108,
     "title": "U+2394 \u2394 should be the same size as U+2B23 \u2b23",
