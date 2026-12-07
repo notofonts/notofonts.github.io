@@ -9366,11 +9366,6 @@
   "gh_url": "https://notofonts.github.io/latin-greek-cyrillic",
   "issues": [
    {
-    "number": 590,
-    "title": "sha256:1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f",
-    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/590"
-   },
-   {
     "number": 589,
     "title": "Noto Sans Mono: U+25CD is 2x too large, and Geometric Shapes mix 1-cell and 2-cell widths",
     "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/589"
@@ -11633,11 +11628,6 @@
     "number": 56,
     "title": "Regression: Noto Sans Mongolian 3.100+ Google Fonts builds render Mongolian letter shapes incorrectly",
     "url": "https://github.com/notofonts/mongolian/issues/56"
-   },
-   {
-    "number": 51,
-    "title": "Regression: The glyphs for \"Mongol\" written in the Mongolian script are incorrect",
-    "url": "https://github.com/notofonts/mongolian/issues/51"
    },
    {
     "number": 32,
