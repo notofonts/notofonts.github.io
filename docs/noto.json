@@ -3235,11 +3235,6 @@
     "number": 34,
     "title": "Noto Devanagari : Addition of more alternative glyphs",
     "url": "https://github.com/notofonts/devanagari/issues/34"
-   },
-   {
-    "number": 4,
-    "title": "Jihvamuliya and upadhmaniya do not stack in Devanagari",
-    "url": "https://github.com/notofonts/devanagari/issues/4"
    }
   ],
   "repo_url": "https://www.github.com/notofonts/devanagari",

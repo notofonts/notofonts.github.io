@@ -4007,7 +4007,7 @@
   "families_count": 2,
   "gh_url": "https://notofonts.github.io/devanagari",
   "has_releases": true,
-  "issue_count": 14,
+  "issue_count": 13,
   "issues": [
    {
     "number": 76,
@@ -4073,11 +4073,6 @@
     "number": 34,
     "title": "Noto Devanagari : Addition of more alternative glyphs",
     "url": "https://github.com/notofonts/devanagari/issues/34"
-   },
-   {
-    "number": 4,
-    "title": "Jihvamuliya and upadhmaniya do not stack in Devanagari",
-    "url": "https://github.com/notofonts/devanagari/issues/4"
    }
   ],
   "repo_url": "https://www.github.com/notofonts/devanagari",
