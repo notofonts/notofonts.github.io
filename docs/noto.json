@@ -6937,6 +6937,11 @@
   "gh_url": "https://notofonts.github.io/kannada",
   "issues": [
    {
+    "number": 65,
+    "title": "Don't form a below-base consonant after ZWNJ + virama",
+    "url": "https://github.com/notofonts/kannada/pull/65"
+   },
+   {
     "number": 62,
     "title": "Vocalic L/LL glyphs",
     "url": "https://github.com/notofonts/kannada/issues/62"
