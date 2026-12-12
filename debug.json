@@ -11165,8 +11165,13 @@
   "families_count": 4,
   "gh_url": "https://notofonts.github.io/latin-greek-cyrillic",
   "has_releases": true,
-  "issue_count": 167,
+  "issue_count": 168,
   "issues": [
+   {
+    "number": 591,
+    "title": "Contribution proposal: Cyrillic Letter Tje (U+1C89, U+1C8A)",
+    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/591"
+   },
    {
     "number": 589,
     "title": "Noto Sans Mono: U+25CD is 2x too large, and Geometric Shapes mix 1-cell and 2-cell widths",
