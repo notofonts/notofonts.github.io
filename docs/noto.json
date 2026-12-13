@@ -9366,6 +9366,16 @@
   "gh_url": "https://notofonts.github.io/latin-greek-cyrillic",
   "issues": [
    {
+    "number": 593,
+    "title": "Add Noto Squad",
+    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/593"
+   },
+   {
+    "number": 592,
+    "title": "Devanagari support in Noto Sans Regular",
+    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/592"
+   },
+   {
     "number": 591,
     "title": "Contribution proposal: Cyrillic Letter Tje (U+1C89, U+1C8A)",
     "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/591"
