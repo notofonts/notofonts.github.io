@@ -10,7 +10,8 @@
   "8": 8,
   "9": 6,
   "10": 14,
-  "11": 6
+  "11": 6,
+  "12": 6
  },
  "open_per_repo": {
   "adlam": 4,
@@ -32,7 +33,7 @@
   "dives-akuru": 8,
   "dogra": 2,
   "duployan": 2,
-  "egyptian-hieroglyphs": 9,
+  "egyptian-hieroglyphs": 8,
   "elbasan": 1,
   "ethiopic": 3,
   "georgian": 3,
@@ -56,17 +57,17 @@
   "khojki": 2,
   "khudawadi": 1,
   "lao": 2,
-  "latin-greek-cyrillic": 163,
+  "latin-greek-cyrillic": 167,
   "limbu": 2,
   "malayalam": 6,
   "mandaic": 2,
   "manichaean": 3,
   "masaram-gondi": 1,
-  "math": 17,
+  "math": 18,
   "meetei-mayek": 1,
   "miao": 1,
   "modi": 7,
-  "mongolian": 5,
+  "mongolian": 4,
   "music": 1,
   "myanmar": 33,
   "nag-mundari": 1,
@@ -115,10 +116,10 @@
   "znamenny": 3
  },
  "open_per_tier": {
-  "1": 299,
+  "1": 303,
   "2": 59,
   "3": 157,
-  "4": 62,
+  "4": 61,
   "5": 38
  },
  "opened_per_month": {
@@ -132,7 +133,8 @@
   "8": 11,
   "9": 6,
   "10": 16,
-  "11": 14
+  "11": 14,
+  "12": 9
  },
  "releases_per_month": {
   "1": [
@@ -551,6 +553,7 @@
   "8": 601,
   "9": 605,
   "10": 604,
-  "11": 607
+  "11": 607,
+  "12": 615
  }
 }

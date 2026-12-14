@@ -1120,7 +1120,7 @@
   "url": "https://github.com/notofonts/devanagari/issues/3"
  },
  {
-  "closedAt": null,
+  "closedAt": "2026-12-09T03:44:11Z",
   "createdAt": "2018-06-07T15:23:29Z",
   "repo": "devanagari",
   "tier": 1,
@@ -1342,6 +1342,13 @@
   "repo": "devanagari",
   "tier": 1,
   "url": "https://github.com/notofonts/devanagari/issues/75"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-12-02T19:39:59Z",
+  "repo": "devanagari",
+  "tier": 1,
+  "url": "https://github.com/notofonts/devanagari/issues/76"
  },
  {
   "closedAt": null,
@@ -1582,7 +1589,7 @@
   "url": "https://github.com/notofonts/egyptian-hieroglyphs/issues/22"
  },
  {
-  "closedAt": null,
+  "closedAt": "2026-12-01T05:39:20Z",
   "createdAt": "2026-11-28T15:08:24Z",
   "repo": "egyptian-hieroglyphs",
   "tier": 4,
@@ -4067,6 +4074,55 @@
   "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/586"
  },
  {
+  "closedAt": "2026-12-03T11:24:53Z",
+  "createdAt": "2026-12-03T10:44:52Z",
+  "repo": "latin-greek-cyrillic",
+  "tier": 1,
+  "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/587"
+ },
+ {
+  "closedAt": "2026-12-03T11:25:02Z",
+  "createdAt": "2026-12-03T10:45:29Z",
+  "repo": "latin-greek-cyrillic",
+  "tier": 1,
+  "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/588"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-12-03T15:25:18Z",
+  "repo": "latin-greek-cyrillic",
+  "tier": 1,
+  "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/589"
+ },
+ {
+  "closedAt": "2026-12-06T10:37:26Z",
+  "createdAt": "2026-12-05T21:56:26Z",
+  "repo": "latin-greek-cyrillic",
+  "tier": 1,
+  "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/590"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-12-11T20:50:59Z",
+  "repo": "latin-greek-cyrillic",
+  "tier": 1,
+  "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/591"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-12-12T12:12:04Z",
+  "repo": "latin-greek-cyrillic",
+  "tier": 1,
+  "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/592"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-12-12T19:27:05Z",
+  "repo": "latin-greek-cyrillic",
+  "tier": 1,
+  "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/593"
+ },
+ {
   "closedAt": null,
   "createdAt": "2024-06-09T17:17:40Z",
   "repo": "limbu",
@@ -4599,6 +4655,13 @@
   "url": "https://github.com/notofonts/math/issues/109"
  },
  {
+  "closedAt": null,
+  "createdAt": "2026-12-05T19:58:34Z",
+  "repo": "math",
+  "tier": 3,
+  "url": "https://github.com/notofonts/math/issues/112"
+ },
+ {
   "closedAt": "2024-07-24T16:09:41Z",
   "createdAt": "2024-07-24T15:00:07Z",
   "repo": "medefaidrin",
@@ -4718,7 +4781,7 @@
   "url": "https://github.com/notofonts/mongolian/issues/49"
  },
  {
-  "closedAt": null,
+  "closedAt": "2026-12-06T15:37:00Z",
   "createdAt": "2026-10-27T16:47:32Z",
   "repo": "mongolian",
   "tier": 3,
