@@ -12743,7 +12743,13 @@
    }
   },
   "gh_url": "https://notofonts.github.io/newa",
-  "issues": [],
+  "issues": [
+   {
+    "number": 10,
+    "title": "Request to update outdated Noto Sans Newa system font on Android to v2.007",
+    "url": "https://github.com/notofonts/newa/issues/10"
+   }
+  ],
   "repo_url": "https://www.github.com/notofonts/newa",
   "tier": 3,
   "title": "Noto Newa"
