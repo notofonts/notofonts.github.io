@@ -15061,7 +15061,7 @@
   "families_count": 1,
   "gh_url": "https://notofonts.github.io/nastaliq",
   "has_releases": true,
-  "issue_count": 34,
+  "issue_count": 33,
   "issues": [
    {
     "number": 111,
@@ -15127,11 +15127,6 @@
     "number": 93,
     "title": "Fatha overlap",
     "url": "https://github.com/notofonts/nastaliq/issues/93"
-   },
-   {
-    "number": 92,
-    "title": "Overlap with teh dots and qaf dots",
-    "url": "https://github.com/notofonts/nastaliq/issues/92"
    },
    {
     "number": 91,
