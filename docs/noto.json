@@ -8809,42 +8809,6 @@
       "fonts/NotoSansMono/hinted/ttf/NotoSansMono-Thin.ttf"
      ],
      "unhinted": [
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-Black.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-Bold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-Condensed.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-CondensedBlack.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-CondensedBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-CondensedExtraBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-CondensedExtraLight.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-CondensedLight.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-CondensedMedium.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-CondensedSemiBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-CondensedThin.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraCondensed.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraCondensedBlack.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraCondensedBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraCondensedExtraBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraCondensedExtraLight.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraCondensedLight.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraCondensedMedium.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraCondensedSemiBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraCondensedThin.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-ExtraLight.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-Light.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-Medium.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-Regular.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiCondensed.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiCondensedBlack.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiCondensedBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiCondensedExtraBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiCondensedExtraLight.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiCondensedLight.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiCondensedMedium.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiCondensedSemiBold.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-SemiCondensedThin.otf",
-      "fonts/NotoSansMono/unhinted/otf/NotoSansMono-Thin.otf",
       "fonts/NotoSansMono/unhinted/slim-variable-ttf/NotoSansMono[wght].ttf",
       "fonts/NotoSansMono/unhinted/ttf/NotoSansMono-Black.ttf",
       "fonts/NotoSansMono/unhinted/ttf/NotoSansMono-Bold.ttf",
@@ -8882,14 +8846,14 @@
       "fonts/NotoSansMono/unhinted/ttf/NotoSansMono-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansMono/unhinted/ttf/NotoSansMono-SemiCondensedThin.ttf",
       "fonts/NotoSansMono/unhinted/ttf/NotoSansMono-Thin.ttf",
-      "fonts/NotoSansMono/unhinted/variable/NotoSansMono[wdth,wght].ttf"
+      "fonts/NotoSansMono/unhinted/variable-ttf/NotoSansMono[wdth,wght].ttf"
      ]
     },
     "latest_release": {
-     "notes": "Noto Sans Mono v2.014\n\nThis release:\n\n* Updates the shape of U+AB5A SMALL LETTER Y WITH SHORT RIGHT LEG to match Unicode 15.1\n* Improves U+019E SMALL LETTER N WITH LONG RIGHT LEG and U+A798 CAPITAL LETTER F WITH STROKE\n* Improves the hook shape on V WITH HOOK (#178)\n* Ensures that diacritic stacks in Romanian are not reordered (#214)\n* Corrects the anchoring of double-width diacritics (#132)\n* Support the sequence U+2E2B, U+032E for typicon notation (#63)\n* Corrects the shape of U+2E49 DOUBLE STACKED COMMA, U+2229 INTERSECTION and U+A789 MODIFIER LETTER COLON (#59, #207, #217)\n* Improves the anchoring of U+A69E COMBINING CYRILLIC LETTER EF and U+2C77 SMALL LETTER TAILLESS PHI (#220, #69)\n* Adds IPA localizations to Greek script (#110)\n* Makes full-width and half-width braces different widths (#61)\n* Corrects anchor positions on U+1D16 TOP HALF O and U+1D17 BOTTOM HALF O (#67)\n",
-     "published": "2023-09-30T11:11:22+00:00",
-     "url": "https://github.com/notofonts/latin-greek-cyrillic/releases/tag/NotoSansMono-v2.014",
-     "version": "v2.014"
+     "notes": "Noto Sans Mono v2.015\n\nMake all the geometrics shapes monospace, thanks to @m4rc1e (#594)\n",
+     "published": "2026-12-17T11:39:34+00:00",
+     "url": "https://github.com/notofonts/latin-greek-cyrillic/releases/tag/NotoSansMono-v2.015",
+     "version": "v2.015"
     }
    },
    "Noto Serif": {
@@ -9366,14 +9330,9 @@
   "gh_url": "https://notofonts.github.io/latin-greek-cyrillic",
   "issues": [
    {
-    "number": 593,
-    "title": "Add Noto Squad",
-    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/593"
-   },
-   {
-    "number": 592,
-    "title": "Devanagari support in Noto Sans Regular",
-    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/592"
+    "number": 595,
+    "title": "U+25C0 and U+25C1 sink slightly below the baseline in the heavier weights of Noto Sans Mono",
+    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/595"
    },
    {
     "number": 591,
@@ -9394,11 +9353,6 @@
     "number": 584,
     "title": "Underscore and lowercase j overlap",
     "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/584"
-   },
-   {
-    "number": 583,
-    "title": "Github Actions STILL not building Noto Serif Unhinted Variable",
-    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/583"
    },
    {
     "number": 582,
