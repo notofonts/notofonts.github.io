@@ -553,7 +553,7 @@
   "url": "https://github.com/notofonts/arabic/issues/296"
  },
  {
-  "closedAt": null,
+  "closedAt": "2026-12-18T14:56:48Z",
   "createdAt": "2026-11-12T06:16:05Z",
   "repo": "arabic",
   "tier": 1,
@@ -4046,7 +4046,7 @@
   "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/582"
  },
  {
-  "closedAt": null,
+  "closedAt": "2026-12-17T13:12:06Z",
   "createdAt": "2026-11-14T08:55:54Z",
   "repo": "latin-greek-cyrillic",
   "tier": 1,
@@ -4109,18 +4109,25 @@
   "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/591"
  },
  {
-  "closedAt": null,
+  "closedAt": "2026-12-17T11:24:05Z",
   "createdAt": "2026-12-12T12:12:04Z",
   "repo": "latin-greek-cyrillic",
   "tier": 1,
   "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/592"
  },
  {
-  "closedAt": null,
+  "closedAt": "2026-12-17T11:19:53Z",
   "createdAt": "2026-12-12T19:27:05Z",
   "repo": "latin-greek-cyrillic",
   "tier": 1,
   "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/593"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-12-17T13:25:59Z",
+  "repo": "latin-greek-cyrillic",
+  "tier": 1,
+  "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/595"
  },
  {
   "closedAt": null,
@@ -5418,7 +5425,7 @@
   "url": "https://github.com/notofonts/nastaliq/issues/91"
  },
  {
-  "closedAt": null,
+  "closedAt": "2026-12-16T08:39:58Z",
   "createdAt": "2025-08-06T10:49:34Z",
   "repo": "nastaliq",
   "tier": 1,
@@ -5507,6 +5514,13 @@
   "repo": "nastaliq",
   "tier": 1,
   "url": "https://github.com/notofonts/nastaliq/issues/104"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-12-14T08:41:08Z",
+  "repo": "newa",
+  "tier": 3,
+  "url": "https://github.com/notofonts/newa/issues/10"
  },
  {
   "closedAt": null,

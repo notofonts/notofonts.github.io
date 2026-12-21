@@ -11,13 +11,13 @@
   "9": 6,
   "10": 14,
   "11": 6,
-  "12": 6
+  "12": 11
  },
  "open_per_repo": {
   "adlam": 4,
   "ahom": 6,
   "anatolian-hieroglyphs": 1,
-  "arabic": 27,
+  "arabic": 26,
   "armenian": 2,
   "balinese": 4,
   "batak": 4,
@@ -57,7 +57,7 @@
   "khojki": 2,
   "khudawadi": 1,
   "lao": 2,
-  "latin-greek-cyrillic": 167,
+  "latin-greek-cyrillic": 165,
   "limbu": 2,
   "malayalam": 6,
   "mandaic": 2,
@@ -72,7 +72,8 @@
   "myanmar": 33,
   "nag-mundari": 1,
   "nandinagari": 6,
-  "nastaliq": 31,
+  "nastaliq": 30,
+  "newa": 1,
   "nko": 1,
   "nushu": 1,
   "old-hungarian": 7,
@@ -116,9 +117,9 @@
   "znamenny": 3
  },
  "open_per_tier": {
-  "1": 303,
+  "1": 299,
   "2": 59,
-  "3": 157,
+  "3": 158,
   "4": 61,
   "5": 38
  },
@@ -134,7 +135,7 @@
   "9": 6,
   "10": 16,
   "11": 14,
-  "12": 9
+  "12": 11
  },
  "releases_per_month": {
   "1": [
@@ -536,6 +537,10 @@
    }
   ],
   "12": [
+   {
+    "tag": "NotoSansMono-v2.015",
+    "url": "https://github.com/notofonts/latin-greek-cyrillic/releases/tag/NotoSansMono-v2.015"
+   },
    {
     "tag": "NotoSansBengali-v3.010",
     "url": "https://github.com/notofonts/bengali/releases/tag/NotoSansBengali-v3.010"
