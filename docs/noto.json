@@ -9325,6 +9325,11 @@
   "gh_url": "https://notofonts.github.io/latin-greek-cyrillic",
   "issues": [
    {
+    "number": 596,
+    "title": "Tilde diacritic looks like macron at some sizes",
+    "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/596"
+   },
+   {
     "number": 595,
     "title": "U+25C0 and U+25C1 sink slightly below the baseline in the heavier weights of Noto Sans Mono",
     "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/595"
