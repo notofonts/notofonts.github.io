@@ -12449,6 +12449,16 @@
   "gh_url": "https://notofonts.github.io/nastaliq",
   "issues": [
    {
+    "number": 113,
+    "title": "Google Fonts page still using Version 3.007",
+    "url": "https://github.com/notofonts/nastaliq/issues/113"
+   },
+   {
+    "number": 112,
+    "title": "Regression: Charaters no longer use proper forms when joining to U+08AC (\u08ac, ROHINGYA YEH)",
+    "url": "https://github.com/notofonts/nastaliq/issues/112"
+   },
+   {
     "number": 111,
     "title": "Raise winAscent to 2850 in the Bold master and static instances (fixes #100)",
     "url": "https://github.com/notofonts/nastaliq/pull/111"
@@ -14014,6 +14024,16 @@
   },
   "gh_url": "https://notofonts.github.io/siddham",
   "issues": [
+   {
+    "number": 29,
+    "title": "Preserve encoded cloud and warbler vowel distinctions in ss05",
+    "url": "https://github.com/notofonts/siddham/pull/29"
+   },
+   {
+    "number": 28,
+    "title": "Fix duplicate distance adjustment in Siddham \u00f1\u00f1\u012b (issue #22)",
+    "url": "https://github.com/notofonts/siddham/pull/28"
+   },
    {
     "number": 25,
     "title": "-AI, -AU, and R-GH incorrectly shaped",
