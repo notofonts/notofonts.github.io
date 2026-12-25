@@ -11124,8 +11124,13 @@
   "families_count": 4,
   "gh_url": "https://notofonts.github.io/latin-greek-cyrillic",
   "has_releases": true,
-  "issue_count": 169,
+  "issue_count": 170,
   "issues": [
+   {
+    "number": 597,
+    "title": "Fix cyrillic dzzhe",
+    "url": "https://github.com/notofonts/latin-greek-cyrillic/pull/597"
+   },
    {
     "number": 596,
     "title": "Tilde diacritic looks like macron at some sizes",
