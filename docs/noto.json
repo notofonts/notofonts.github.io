@@ -12454,6 +12454,11 @@
   "gh_url": "https://notofonts.github.io/nastaliq",
   "issues": [
    {
+    "number": 114,
+    "title": "Merry Christmas & Happy holidays!!!",
+    "url": "https://github.com/notofonts/nastaliq/issues/114"
+   },
+   {
     "number": 113,
     "title": "Google Fonts page still using Version 3.007",
     "url": "https://github.com/notofonts/nastaliq/issues/113"
