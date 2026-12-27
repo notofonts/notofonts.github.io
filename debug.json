@@ -15020,13 +15020,8 @@
   "families_count": 1,
   "gh_url": "https://notofonts.github.io/nastaliq",
   "has_releases": true,
-  "issue_count": 36,
+  "issue_count": 35,
   "issues": [
-   {
-    "number": 114,
-    "title": "Merry Christmas & Happy holidays!!!",
-    "url": "https://github.com/notofonts/nastaliq/issues/114"
-   },
    {
     "number": 113,
     "title": "Google Fonts page still using Version 3.007",
