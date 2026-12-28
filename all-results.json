@@ -4131,6 +4131,13 @@
  },
  {
   "closedAt": null,
+  "createdAt": "2026-12-22T05:25:16Z",
+  "repo": "latin-greek-cyrillic",
+  "tier": 1,
+  "url": "https://github.com/notofonts/latin-greek-cyrillic/issues/596"
+ },
+ {
+  "closedAt": null,
   "createdAt": "2024-06-09T17:17:40Z",
   "repo": "limbu",
   "tier": 2,
@@ -5514,6 +5521,27 @@
   "repo": "nastaliq",
   "tier": 1,
   "url": "https://github.com/notofonts/nastaliq/issues/104"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-12-23T02:54:18Z",
+  "repo": "nastaliq",
+  "tier": 1,
+  "url": "https://github.com/notofonts/nastaliq/issues/112"
+ },
+ {
+  "closedAt": null,
+  "createdAt": "2026-12-23T19:27:06Z",
+  "repo": "nastaliq",
+  "tier": 1,
+  "url": "https://github.com/notofonts/nastaliq/issues/113"
+ },
+ {
+  "closedAt": "2026-12-26T12:59:21Z",
+  "createdAt": "2026-12-25T19:43:02Z",
+  "repo": "nastaliq",
+  "tier": 1,
+  "url": "https://github.com/notofonts/nastaliq/issues/114"
  },
  {
   "closedAt": null,

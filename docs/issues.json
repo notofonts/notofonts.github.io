@@ -11,7 +11,7 @@
   "9": 6,
   "10": 14,
   "11": 6,
-  "12": 11
+  "12": 12
  },
  "open_per_repo": {
   "adlam": 4,
@@ -57,7 +57,7 @@
   "khojki": 2,
   "khudawadi": 1,
   "lao": 2,
-  "latin-greek-cyrillic": 165,
+  "latin-greek-cyrillic": 166,
   "limbu": 2,
   "malayalam": 6,
   "mandaic": 2,
@@ -72,7 +72,7 @@
   "myanmar": 33,
   "nag-mundari": 1,
   "nandinagari": 6,
-  "nastaliq": 30,
+  "nastaliq": 32,
   "newa": 1,
   "nko": 1,
   "nushu": 1,
@@ -117,7 +117,7 @@
   "znamenny": 3
  },
  "open_per_tier": {
-  "1": 299,
+  "1": 302,
   "2": 59,
   "3": 158,
   "4": 61,
@@ -135,7 +135,7 @@
   "9": 6,
   "10": 16,
   "11": 14,
-  "12": 11
+  "12": 15
  },
  "releases_per_month": {
   "1": [
