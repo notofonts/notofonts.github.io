@@ -13980,8 +13980,13 @@
   "families_count": 1,
   "gh_url": "https://notofonts.github.io/mongolian",
   "has_releases": true,
-  "issue_count": 4,
+  "issue_count": 5,
   "issues": [
+   {
+    "number": 59,
+    "title": "Fix/mongolian shaping regression",
+    "url": "https://github.com/notofonts/mongolian/pull/59"
+   },
    {
     "number": 58,
     "title": "<U+1820 + MVS + U+1820> is rendered incorrectly",
