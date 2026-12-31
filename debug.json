@@ -1093,7 +1093,7 @@
       "fonts/NotoSansArmenian/full/ttf/NotoSansArmenian-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansArmenian/full/ttf/NotoSansArmenian-SemiCondensedThin.ttf",
       "fonts/NotoSansArmenian/full/ttf/NotoSansArmenian-Thin.ttf",
-      "fonts/NotoSansArmenian/full/variable/NotoSansArmenian[wdth,wght].ttf"
+      "fonts/NotoSansArmenian/full/variable-ttf/NotoSansArmenian[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansArmenian/hinted/ttf/NotoSansArmenian-Black.ttf",
@@ -1207,7 +1207,7 @@
       "fonts/NotoSansArmenian/unhinted/ttf/NotoSansArmenian-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansArmenian/unhinted/ttf/NotoSansArmenian-SemiCondensedThin.ttf",
       "fonts/NotoSansArmenian/unhinted/ttf/NotoSansArmenian-Thin.ttf",
-      "fonts/NotoSansArmenian/unhinted/variable/NotoSansArmenian[wdth,wght].ttf"
+      "fonts/NotoSansArmenian/unhinted/variable-ttf/NotoSansArmenian[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -1320,7 +1320,7 @@
       "fonts/NotoSerifArmenian/full/ttf/NotoSerifArmenian-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifArmenian/full/ttf/NotoSerifArmenian-SemiCondensedThin.ttf",
       "fonts/NotoSerifArmenian/full/ttf/NotoSerifArmenian-Thin.ttf",
-      "fonts/NotoSerifArmenian/full/variable/NotoSerifArmenian[wdth,wght].ttf"
+      "fonts/NotoSerifArmenian/full/variable-ttf/NotoSerifArmenian[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSerifArmenian/hinted/ttf/NotoSerifArmenian-Black.ttf",
@@ -1434,7 +1434,7 @@
       "fonts/NotoSerifArmenian/unhinted/ttf/NotoSerifArmenian-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifArmenian/unhinted/ttf/NotoSerifArmenian-SemiCondensedThin.ttf",
       "fonts/NotoSerifArmenian/unhinted/ttf/NotoSerifArmenian-Thin.ttf",
-      "fonts/NotoSerifArmenian/unhinted/variable/NotoSerifArmenian[wdth,wght].ttf"
+      "fonts/NotoSerifArmenian/unhinted/variable-ttf/NotoSerifArmenian[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -2718,7 +2718,7 @@
       "fonts/NotoSansCanadianAboriginal/full/ttf/NotoSansCanadianAboriginal-Regular.ttf",
       "fonts/NotoSansCanadianAboriginal/full/ttf/NotoSansCanadianAboriginal-SemiBold.ttf",
       "fonts/NotoSansCanadianAboriginal/full/ttf/NotoSansCanadianAboriginal-Thin.ttf",
-      "fonts/NotoSansCanadianAboriginal/full/variable/NotoSansCanadianAboriginal[wght].ttf"
+      "fonts/NotoSansCanadianAboriginal/full/variable-ttf/NotoSansCanadianAboriginal[wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansCanadianAboriginal/hinted/ttf/NotoSansCanadianAboriginal-Black.ttf",
@@ -2751,7 +2751,7 @@
       "fonts/NotoSansCanadianAboriginal/unhinted/ttf/NotoSansCanadianAboriginal-Regular.ttf",
       "fonts/NotoSansCanadianAboriginal/unhinted/ttf/NotoSansCanadianAboriginal-SemiBold.ttf",
       "fonts/NotoSansCanadianAboriginal/unhinted/ttf/NotoSansCanadianAboriginal-Thin.ttf",
-      "fonts/NotoSansCanadianAboriginal/unhinted/variable/NotoSansCanadianAboriginal[wght].ttf"
+      "fonts/NotoSansCanadianAboriginal/unhinted/variable-ttf/NotoSansCanadianAboriginal[wght].ttf"
      ]
     },
     "latest_release": {
@@ -5041,7 +5041,7 @@
       "fonts/NotoSansGeorgian/full/ttf/NotoSansGeorgian-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansGeorgian/full/ttf/NotoSansGeorgian-SemiCondensedThin.ttf",
       "fonts/NotoSansGeorgian/full/ttf/NotoSansGeorgian-Thin.ttf",
-      "fonts/NotoSansGeorgian/full/variable/NotoSansGeorgian[wdth,wght].ttf"
+      "fonts/NotoSansGeorgian/full/variable-ttf/NotoSansGeorgian[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansGeorgian/hinted/ttf/NotoSansGeorgian-Black.ttf",
@@ -5155,7 +5155,7 @@
       "fonts/NotoSansGeorgian/unhinted/ttf/NotoSansGeorgian-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansGeorgian/unhinted/ttf/NotoSansGeorgian-SemiCondensedThin.ttf",
       "fonts/NotoSansGeorgian/unhinted/ttf/NotoSansGeorgian-Thin.ttf",
-      "fonts/NotoSansGeorgian/unhinted/variable/NotoSansGeorgian[wdth,wght].ttf"
+      "fonts/NotoSansGeorgian/unhinted/variable-ttf/NotoSansGeorgian[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -5258,7 +5258,7 @@
       "fonts/NotoSerifGeorgian/full/ttf/NotoSerifGeorgian-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifGeorgian/full/ttf/NotoSerifGeorgian-SemiCondensedThin.ttf",
       "fonts/NotoSerifGeorgian/full/ttf/NotoSerifGeorgian-Thin.ttf",
-      "fonts/NotoSerifGeorgian/full/variable/NotoSerifGeorgian[wdth,wght].ttf"
+      "fonts/NotoSerifGeorgian/full/variable-ttf/NotoSerifGeorgian[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSerifGeorgian/hinted/ttf/NotoSerifGeorgian-Black.ttf",
@@ -5372,7 +5372,7 @@
       "fonts/NotoSerifGeorgian/unhinted/ttf/NotoSerifGeorgian-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifGeorgian/unhinted/ttf/NotoSerifGeorgian-SemiCondensedThin.ttf",
       "fonts/NotoSerifGeorgian/unhinted/ttf/NotoSerifGeorgian-Thin.ttf",
-      "fonts/NotoSerifGeorgian/unhinted/variable/NotoSerifGeorgian[wdth,wght].ttf"
+      "fonts/NotoSerifGeorgian/unhinted/variable-ttf/NotoSerifGeorgian[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -5790,7 +5790,7 @@
       "fonts/NotoSansGujarati/full/ttf/NotoSansGujaratiUI-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansGujarati/full/ttf/NotoSansGujaratiUI-SemiCondensedThin.ttf",
       "fonts/NotoSansGujarati/full/ttf/NotoSansGujaratiUI-Thin.ttf",
-      "fonts/NotoSansGujarati/full/variable/NotoSansGujarati[wdth,wght].ttf"
+      "fonts/NotoSansGujarati/full/variable-ttf/NotoSansGujarati[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansGujarati/hinted/ttf/NotoSansGujarati-Black.ttf",
@@ -6012,7 +6012,7 @@
       "fonts/NotoSansGujarati/unhinted/ttf/NotoSansGujaratiUI-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansGujarati/unhinted/ttf/NotoSansGujaratiUI-SemiCondensedThin.ttf",
       "fonts/NotoSansGujarati/unhinted/ttf/NotoSansGujaratiUI-Thin.ttf",
-      "fonts/NotoSansGujarati/unhinted/variable/NotoSansGujarati[wdth,wght].ttf"
+      "fonts/NotoSansGujarati/unhinted/variable-ttf/NotoSansGujarati[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -6061,7 +6061,7 @@
       "fonts/NotoSerifGujarati/full/ttf/NotoSerifGujarati-Regular.ttf",
       "fonts/NotoSerifGujarati/full/ttf/NotoSerifGujarati-SemiBold.ttf",
       "fonts/NotoSerifGujarati/full/ttf/NotoSerifGujarati-Thin.ttf",
-      "fonts/NotoSerifGujarati/full/variable/NotoSerifGujarati[wght].ttf"
+      "fonts/NotoSerifGujarati/full/variable-ttf/NotoSerifGujarati[wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSerifGujarati/hinted/ttf/NotoSerifGujarati-Black.ttf",
@@ -6094,7 +6094,7 @@
       "fonts/NotoSerifGujarati/unhinted/ttf/NotoSerifGujarati-Regular.ttf",
       "fonts/NotoSerifGujarati/unhinted/ttf/NotoSerifGujarati-SemiBold.ttf",
       "fonts/NotoSerifGujarati/unhinted/ttf/NotoSerifGujarati-Thin.ttf",
-      "fonts/NotoSerifGujarati/unhinted/variable/NotoSerifGujarati[wght].ttf"
+      "fonts/NotoSerifGujarati/unhinted/variable-ttf/NotoSerifGujarati[wght].ttf"
      ]
     },
     "latest_release": {
@@ -6979,7 +6979,7 @@
       "fonts/NotoRashiHebrew/full/ttf/NotoRashiHebrew-Regular.ttf",
       "fonts/NotoRashiHebrew/full/ttf/NotoRashiHebrew-SemiBold.ttf",
       "fonts/NotoRashiHebrew/full/ttf/NotoRashiHebrew-Thin.ttf",
-      "fonts/NotoRashiHebrew/full/variable/NotoRashiHebrew[wght].ttf"
+      "fonts/NotoRashiHebrew/full/variable-ttf/NotoRashiHebrew[wght].ttf"
      ],
      "hinted": [
       "fonts/NotoRashiHebrew/hinted/ttf/NotoRashiHebrew-Black.ttf",
@@ -7012,7 +7012,7 @@
       "fonts/NotoRashiHebrew/unhinted/ttf/NotoRashiHebrew-Regular.ttf",
       "fonts/NotoRashiHebrew/unhinted/ttf/NotoRashiHebrew-SemiBold.ttf",
       "fonts/NotoRashiHebrew/unhinted/ttf/NotoRashiHebrew-Thin.ttf",
-      "fonts/NotoRashiHebrew/unhinted/variable/NotoRashiHebrew[wght].ttf"
+      "fonts/NotoRashiHebrew/unhinted/variable-ttf/NotoRashiHebrew[wght].ttf"
      ]
     },
     "latest_release": {
@@ -7327,7 +7327,7 @@
       "fonts/NotoSerifHebrew/full/ttf/NotoSerifHebrew-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifHebrew/full/ttf/NotoSerifHebrew-SemiCondensedThin.ttf",
       "fonts/NotoSerifHebrew/full/ttf/NotoSerifHebrew-Thin.ttf",
-      "fonts/NotoSerifHebrew/full/variable/NotoSerifHebrew[wdth,wght].ttf"
+      "fonts/NotoSerifHebrew/full/variable-ttf/NotoSerifHebrew[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSerifHebrew/hinted/ttf/NotoSerifHebrew-Black.ttf",
@@ -7441,7 +7441,7 @@
       "fonts/NotoSerifHebrew/unhinted/ttf/NotoSerifHebrew-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifHebrew/unhinted/ttf/NotoSerifHebrew-SemiCondensedThin.ttf",
       "fonts/NotoSerifHebrew/unhinted/ttf/NotoSerifHebrew-Thin.ttf",
-      "fonts/NotoSerifHebrew/unhinted/variable/NotoSerifHebrew[wdth,wght].ttf"
+      "fonts/NotoSerifHebrew/unhinted/variable-ttf/NotoSerifHebrew[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -8414,7 +8414,7 @@
       "fonts/NotoSerifKannada/full/ttf/NotoSerifKannada-Regular.ttf",
       "fonts/NotoSerifKannada/full/ttf/NotoSerifKannada-SemiBold.ttf",
       "fonts/NotoSerifKannada/full/ttf/NotoSerifKannada-Thin.ttf",
-      "fonts/NotoSerifKannada/full/variable/NotoSerifKannada[wght].ttf"
+      "fonts/NotoSerifKannada/full/variable-ttf/NotoSerifKannada[wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSerifKannada/hinted/ttf/NotoSerifKannada-Black.ttf",
@@ -8447,7 +8447,7 @@
       "fonts/NotoSerifKannada/unhinted/ttf/NotoSerifKannada-Regular.ttf",
       "fonts/NotoSerifKannada/unhinted/ttf/NotoSerifKannada-SemiBold.ttf",
       "fonts/NotoSerifKannada/unhinted/ttf/NotoSerifKannada-Thin.ttf",
-      "fonts/NotoSerifKannada/unhinted/variable/NotoSerifKannada[wght].ttf"
+      "fonts/NotoSerifKannada/unhinted/variable-ttf/NotoSerifKannada[wght].ttf"
      ]
     },
     "latest_release": {
@@ -8912,7 +8912,7 @@
       "fonts/NotoSansKhmer/full/ttf/NotoSansKhmer-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansKhmer/full/ttf/NotoSansKhmer-SemiCondensedThin.ttf",
       "fonts/NotoSansKhmer/full/ttf/NotoSansKhmer-Thin.ttf",
-      "fonts/NotoSansKhmer/full/variable/NotoSansKhmer[wdth,wght].ttf"
+      "fonts/NotoSansKhmer/full/variable-ttf/NotoSansKhmer[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansKhmer/hinted/ttf/NotoSansKhmer-Black.ttf",
@@ -9026,7 +9026,7 @@
       "fonts/NotoSansKhmer/unhinted/ttf/NotoSansKhmer-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansKhmer/unhinted/ttf/NotoSansKhmer-SemiCondensedThin.ttf",
       "fonts/NotoSansKhmer/unhinted/ttf/NotoSansKhmer-Thin.ttf",
-      "fonts/NotoSansKhmer/unhinted/variable/NotoSansKhmer[wdth,wght].ttf"
+      "fonts/NotoSansKhmer/unhinted/variable-ttf/NotoSansKhmer[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -9129,7 +9129,7 @@
       "fonts/NotoSerifKhmer/full/ttf/NotoSerifKhmer-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifKhmer/full/ttf/NotoSerifKhmer-SemiCondensedThin.ttf",
       "fonts/NotoSerifKhmer/full/ttf/NotoSerifKhmer-Thin.ttf",
-      "fonts/NotoSerifKhmer/full/variable/NotoSerifKhmer[wdth,wght].ttf"
+      "fonts/NotoSerifKhmer/full/variable-ttf/NotoSerifKhmer[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSerifKhmer/hinted/ttf/NotoSerifKhmer-Black.ttf",
@@ -9243,7 +9243,7 @@
       "fonts/NotoSerifKhmer/unhinted/ttf/NotoSerifKhmer-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifKhmer/unhinted/ttf/NotoSerifKhmer-SemiCondensedThin.ttf",
       "fonts/NotoSerifKhmer/unhinted/ttf/NotoSerifKhmer-Thin.ttf",
-      "fonts/NotoSerifKhmer/unhinted/variable/NotoSerifKhmer[wdth,wght].ttf"
+      "fonts/NotoSerifKhmer/unhinted/variable-ttf/NotoSerifKhmer[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -9349,7 +9349,7 @@
       "fonts/NotoSerifKhojki/full/slim-variable-ttf/NotoSerifKhojki[wght].ttf",
       "fonts/NotoSerifKhojki/full/ttf/NotoSerifKhojki-Bold.ttf",
       "fonts/NotoSerifKhojki/full/ttf/NotoSerifKhojki-Regular.ttf",
-      "fonts/NotoSerifKhojki/full/variable/NotoSerifKhojki[wght].ttf"
+      "fonts/NotoSerifKhojki/full/variable-ttf/NotoSerifKhojki[wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSerifKhojki/hinted/ttf/NotoSerifKhojki-Bold.ttf",
@@ -9361,7 +9361,7 @@
       "fonts/NotoSerifKhojki/unhinted/slim-variable-ttf/NotoSerifKhojki[wght].ttf",
       "fonts/NotoSerifKhojki/unhinted/ttf/NotoSerifKhojki-Bold.ttf",
       "fonts/NotoSerifKhojki/unhinted/ttf/NotoSerifKhojki-Regular.ttf",
-      "fonts/NotoSerifKhojki/unhinted/variable/NotoSerifKhojki[wght].ttf"
+      "fonts/NotoSerifKhojki/unhinted/variable-ttf/NotoSerifKhojki[wght].ttf"
      ]
     },
     "latest_release": {
@@ -18098,7 +18098,7 @@
       "fonts/NotoSansSundanese/full/ttf/NotoSansSundanese-Medium.ttf",
       "fonts/NotoSansSundanese/full/ttf/NotoSansSundanese-Regular.ttf",
       "fonts/NotoSansSundanese/full/ttf/NotoSansSundanese-SemiBold.ttf",
-      "fonts/NotoSansSundanese/full/variable/NotoSansSundanese[wght].ttf"
+      "fonts/NotoSansSundanese/full/variable-ttf/NotoSansSundanese[wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansSundanese/hinted/ttf/NotoSansSundanese-Bold.ttf",
@@ -18116,7 +18116,7 @@
       "fonts/NotoSansSundanese/unhinted/ttf/NotoSansSundanese-Medium.ttf",
       "fonts/NotoSansSundanese/unhinted/ttf/NotoSansSundanese-Regular.ttf",
       "fonts/NotoSansSundanese/unhinted/ttf/NotoSansSundanese-SemiBold.ttf",
-      "fonts/NotoSansSundanese/unhinted/variable/NotoSansSundanese[wght].ttf"
+      "fonts/NotoSansSundanese/unhinted/variable-ttf/NotoSansSundanese[wght].ttf"
      ]
     },
     "latest_release": {
@@ -20026,7 +20026,7 @@
       "fonts/NotoSansTangsa/full/ttf/NotoSansTangsa-Medium.ttf",
       "fonts/NotoSansTangsa/full/ttf/NotoSansTangsa-Regular.ttf",
       "fonts/NotoSansTangsa/full/ttf/NotoSansTangsa-SemiBold.ttf",
-      "fonts/NotoSansTangsa/full/variable/NotoSansTangsa[wght].ttf"
+      "fonts/NotoSansTangsa/full/variable-ttf/NotoSansTangsa[wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansTangsa/hinted/ttf/NotoSansTangsa-Bold.ttf",
@@ -20044,7 +20044,7 @@
       "fonts/NotoSansTangsa/unhinted/ttf/NotoSansTangsa-Medium.ttf",
       "fonts/NotoSansTangsa/unhinted/ttf/NotoSansTangsa-Regular.ttf",
       "fonts/NotoSansTangsa/unhinted/ttf/NotoSansTangsa-SemiBold.ttf",
-      "fonts/NotoSansTangsa/unhinted/variable/NotoSansTangsa[wght].ttf"
+      "fonts/NotoSansTangsa/unhinted/variable-ttf/NotoSansTangsa[wght].ttf"
      ]
     },
     "latest_release": {
@@ -20303,7 +20303,7 @@
       "fonts/NotoSansTelugu/full/ttf/NotoSansTeluguUI-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansTelugu/full/ttf/NotoSansTeluguUI-SemiCondensedThin.ttf",
       "fonts/NotoSansTelugu/full/ttf/NotoSansTeluguUI-Thin.ttf",
-      "fonts/NotoSansTelugu/full/variable/NotoSansTelugu[wdth,wght].ttf"
+      "fonts/NotoSansTelugu/full/variable-ttf/NotoSansTelugu[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansTelugu/hinted/ttf/NotoSansTelugu-Black.ttf",
@@ -20525,8 +20525,8 @@
       "fonts/NotoSansTelugu/unhinted/ttf/NotoSansTeluguUI-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansTelugu/unhinted/ttf/NotoSansTeluguUI-SemiCondensedThin.ttf",
       "fonts/NotoSansTelugu/unhinted/ttf/NotoSansTeluguUI-Thin.ttf",
-      "fonts/NotoSansTelugu/unhinted/variable/NotoSansTelugu-UI-VF.ttf",
-      "fonts/NotoSansTelugu/unhinted/variable/NotoSansTelugu[wdth,wght].ttf"
+      "fonts/NotoSansTelugu/unhinted/variable-ttf/NotoSansTelugu-UI-VF.ttf",
+      "fonts/NotoSansTelugu/unhinted/variable-ttf/NotoSansTelugu[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -20575,7 +20575,7 @@
       "fonts/NotoSerifTelugu/full/ttf/NotoSerifTelugu-Regular.ttf",
       "fonts/NotoSerifTelugu/full/ttf/NotoSerifTelugu-SemiBold.ttf",
       "fonts/NotoSerifTelugu/full/ttf/NotoSerifTelugu-Thin.ttf",
-      "fonts/NotoSerifTelugu/full/variable/NotoSerifTelugu[wght].ttf"
+      "fonts/NotoSerifTelugu/full/variable-ttf/NotoSerifTelugu[wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSerifTelugu/hinted/ttf/NotoSerifTelugu-Black.ttf",
@@ -20608,7 +20608,7 @@
       "fonts/NotoSerifTelugu/unhinted/ttf/NotoSerifTelugu-Regular.ttf",
       "fonts/NotoSerifTelugu/unhinted/ttf/NotoSerifTelugu-SemiBold.ttf",
       "fonts/NotoSerifTelugu/unhinted/ttf/NotoSerifTelugu-Thin.ttf",
-      "fonts/NotoSerifTelugu/unhinted/variable/NotoSerifTelugu[wght].ttf"
+      "fonts/NotoSerifTelugu/unhinted/variable-ttf/NotoSerifTelugu[wght].ttf"
      ]
     },
     "latest_release": {
@@ -20753,7 +20753,7 @@
       "fonts/NotoSansThaana/full/ttf/NotoSansThaana-Regular.ttf",
       "fonts/NotoSansThaana/full/ttf/NotoSansThaana-SemiBold.ttf",
       "fonts/NotoSansThaana/full/ttf/NotoSansThaana-Thin.ttf",
-      "fonts/NotoSansThaana/full/variable/NotoSansThaana[wght].ttf"
+      "fonts/NotoSansThaana/full/variable-ttf/NotoSansThaana[wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansThaana/hinted/ttf/NotoSansThaana-Black.ttf",
@@ -20786,7 +20786,7 @@
       "fonts/NotoSansThaana/unhinted/ttf/NotoSansThaana-Regular.ttf",
       "fonts/NotoSansThaana/unhinted/ttf/NotoSansThaana-SemiBold.ttf",
       "fonts/NotoSansThaana/unhinted/ttf/NotoSansThaana-Thin.ttf",
-      "fonts/NotoSansThaana/unhinted/variable/NotoSansThaana[wght].ttf"
+      "fonts/NotoSansThaana/unhinted/variable-ttf/NotoSansThaana[wght].ttf"
      ]
     },
     "latest_release": {
@@ -20932,7 +20932,7 @@
       "fonts/NotoSansThai/full/ttf/NotoSansThai-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansThai/full/ttf/NotoSansThai-SemiCondensedThin.ttf",
       "fonts/NotoSansThai/full/ttf/NotoSansThai-Thin.ttf",
-      "fonts/NotoSansThai/full/variable/NotoSansThai[wdth,wght].ttf"
+      "fonts/NotoSansThai/full/variable-ttf/NotoSansThai[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSansThai/hinted/ttf/NotoSansThai-Black.ttf",
@@ -21046,7 +21046,7 @@
       "fonts/NotoSansThai/unhinted/ttf/NotoSansThai-SemiCondensedSemiBold.ttf",
       "fonts/NotoSansThai/unhinted/ttf/NotoSansThai-SemiCondensedThin.ttf",
       "fonts/NotoSansThai/unhinted/ttf/NotoSansThai-Thin.ttf",
-      "fonts/NotoSansThai/unhinted/variable/NotoSansThai[wdth,wght].ttf"
+      "fonts/NotoSansThai/unhinted/variable-ttf/NotoSansThai[wdth,wght].ttf"
      ]
     },
     "latest_release": {
@@ -21349,7 +21349,7 @@
       "fonts/NotoSerifThai/full/ttf/NotoSerifThai-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifThai/full/ttf/NotoSerifThai-SemiCondensedThin.ttf",
       "fonts/NotoSerifThai/full/ttf/NotoSerifThai-Thin.ttf",
-      "fonts/NotoSerifThai/full/variable/NotoSerifThai[wdth,wght].ttf"
+      "fonts/NotoSerifThai/full/variable-ttf/NotoSerifThai[wdth,wght].ttf"
      ],
      "hinted": [
       "fonts/NotoSerifThai/hinted/ttf/NotoSerifThai-Black.ttf",
@@ -21463,7 +21463,7 @@
       "fonts/NotoSerifThai/unhinted/ttf/NotoSerifThai-SemiCondensedSemiBold.ttf",
       "fonts/NotoSerifThai/unhinted/ttf/NotoSerifThai-SemiCondensedThin.ttf",
       "fonts/NotoSerifThai/unhinted/ttf/NotoSerifThai-Thin.ttf",
-      "fonts/NotoSerifThai/unhinted/variable/NotoSerifThai[wdth,wght].ttf"
+      "fonts/NotoSerifThai/unhinted/variable-ttf/NotoSerifThai[wdth,wght].ttf"
      ]
     },
     "latest_release": {
