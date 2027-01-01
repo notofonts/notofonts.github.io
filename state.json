@@ -13200,59 +13200,6 @@
    "NotoSerifTelugu-v2.005"
   ]
  },
- "test": {
-  "families": {
-   "Noto Sans Test": {
-    "files": [
-     "fonts/NotoSansTest/full/otf/NotoSansTest-Regular.otf",
-     "fonts/NotoSansTest/full/ttf/NotoSansTest-Regular.ttf",
-     "fonts/NotoSansTest/googlefonts/ttf/NotoSansTest-Regular.ttf",
-     "fonts/NotoSansTest/unhinted/otf/NotoSansTest-Regular.otf",
-     "fonts/NotoSansTest/unhinted/ttf/NotoSansTest-Regular.ttf",
-     "fonts/NotoSansTest/hinted/ttf/NotoSansTest-Regular.ttf"
-    ],
-    "latest_release": {
-     "notes": "Noto Sans Test v1.002\n\nThere are no changes in this release.\n",
-     "published": "2024-04-15T10:03:54+00:00",
-     "url": "https://github.com/notofonts/test/releases/tag/NotoSansTest-v1.002",
-     "version": "v1.002"
-    }
-   },
-   "Noto Serif Test": {
-    "files": [
-     "fonts/NotoSerifTest/unhinted/slim-variable-ttf/NotoSerifTest[wght].ttf",
-     "fonts/NotoSerifTest/unhinted/ttf/NotoSerifTest-Regular.ttf",
-     "fonts/NotoSerifTest/unhinted/ttf/NotoSerifTest-Bold.ttf",
-     "fonts/NotoSerifTest/unhinted/variable-ttf/NotoSerifTest[wght].ttf",
-     "fonts/NotoSerifTest/unhinted/otf/NotoSerifTest-Regular.otf",
-     "fonts/NotoSerifTest/unhinted/otf/NotoSerifTest-Bold.otf",
-     "fonts/NotoSerifTest/hinted/ttf/NotoSerifTest-Regular.ttf",
-     "fonts/NotoSerifTest/hinted/ttf/NotoSerifTest-Bold.ttf",
-     "fonts/NotoSerifTest/googlefonts/slim-variable-ttf/NotoSerifTest[wght].ttf",
-     "fonts/NotoSerifTest/googlefonts/ttf/NotoSerifTest-Regular.ttf",
-     "fonts/NotoSerifTest/googlefonts/ttf/NotoSerifTest-Bold.ttf",
-     "fonts/NotoSerifTest/googlefonts/variable-ttf/NotoSerifTest[wght].ttf",
-     "fonts/NotoSerifTest/full/slim-variable-ttf/NotoSerifTest[wght].ttf",
-     "fonts/NotoSerifTest/full/ttf/NotoSerifTest-Regular.ttf",
-     "fonts/NotoSerifTest/full/ttf/NotoSerifTest-Bold.ttf",
-     "fonts/NotoSerifTest/full/variable-ttf/NotoSerifTest[wght].ttf",
-     "fonts/NotoSerifTest/full/otf/NotoSerifTest-Regular.otf",
-     "fonts/NotoSerifTest/full/otf/NotoSerifTest-Bold.otf"
-    ],
-    "latest_release": {
-     "notes": "Ported from noto-source",
-     "published": "2022-06-20T15:09:06",
-     "url": "https://github.com/notofonts/test/releases/tag/NotoSerifTest-v1.000",
-     "version": "v1.000"
-    }
-   }
-  },
-  "known_releases": [
-   "NotoSerifTest-v1.000",
-   "NotoSansTest-v1.000",
-   "NotoSansTest-v1.002"
-  ]
- },
  "thaana": {
   "families": {
    "Noto Sans Thaana": {

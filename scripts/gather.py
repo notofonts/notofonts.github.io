@@ -22,6 +22,7 @@ SPECIAL_REPOS = [
     "noto-docs",
     "noto-project-template",
     "notoglot-mini",
+    "test",
 ]
 
 

@@ -116,7 +116,7 @@ def get_releases(rpm):
             for release in repo["releases"]["nodes"]:
                 if not release["publishedAt"] or release["publishedAt"] <= "2024-01-01":
                     continue
-                if "notofonts.github.io" in release["url"]:
+                if "notofonts.github.io" in release["url"] or "/notofonts/test/" in release["url"]:
                     continue
                 published = datetime.fromisoformat(release["publishedAt"].replace("Z",""))
                 rpm.setdefault(published.month, []).append(

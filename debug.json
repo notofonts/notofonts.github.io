@@ -20661,69 +20661,6 @@
   "tier": 1,
   "title": "Noto Telugu"
  },
- "test": {
-  "families": {
-   "Noto Sans Test": {
-    "files": {
-     "full": [
-      "fonts/NotoSansTest/full/otf/NotoSansTest-Regular.otf",
-      "fonts/NotoSansTest/full/ttf/NotoSansTest-Regular.ttf"
-     ],
-     "hinted": [
-      "fonts/NotoSansTest/hinted/ttf/NotoSansTest-Regular.ttf"
-     ],
-     "unhinted": [
-      "fonts/NotoSansTest/unhinted/otf/NotoSansTest-Regular.otf",
-      "fonts/NotoSansTest/unhinted/ttf/NotoSansTest-Regular.ttf"
-     ]
-    },
-    "latest_release": {
-     "notes": "Noto Sans Test v1.002\n\nThere are no changes in this release.\n",
-     "published": "2024-04-15T10:03:54+00:00",
-     "url": "https://github.com/notofonts/test/releases/tag/NotoSansTest-v1.002",
-     "version": "v1.002"
-    }
-   },
-   "Noto Serif Test": {
-    "files": {
-     "full": [
-      "fonts/NotoSerifTest/full/otf/NotoSerifTest-Bold.otf",
-      "fonts/NotoSerifTest/full/otf/NotoSerifTest-Regular.otf",
-      "fonts/NotoSerifTest/full/slim-variable-ttf/NotoSerifTest[wght].ttf",
-      "fonts/NotoSerifTest/full/ttf/NotoSerifTest-Bold.ttf",
-      "fonts/NotoSerifTest/full/ttf/NotoSerifTest-Regular.ttf",
-      "fonts/NotoSerifTest/full/variable-ttf/NotoSerifTest[wght].ttf"
-     ],
-     "hinted": [
-      "fonts/NotoSerifTest/hinted/ttf/NotoSerifTest-Bold.ttf",
-      "fonts/NotoSerifTest/hinted/ttf/NotoSerifTest-Regular.ttf"
-     ],
-     "unhinted": [
-      "fonts/NotoSerifTest/unhinted/otf/NotoSerifTest-Bold.otf",
-      "fonts/NotoSerifTest/unhinted/otf/NotoSerifTest-Regular.otf",
-      "fonts/NotoSerifTest/unhinted/slim-variable-ttf/NotoSerifTest[wght].ttf",
-      "fonts/NotoSerifTest/unhinted/ttf/NotoSerifTest-Bold.ttf",
-      "fonts/NotoSerifTest/unhinted/ttf/NotoSerifTest-Regular.ttf",
-      "fonts/NotoSerifTest/unhinted/variable-ttf/NotoSerifTest[wght].ttf"
-     ]
-    },
-    "latest_release": {
-     "notes": "Ported from noto-source",
-     "published": "2022-06-20T15:09:06",
-     "url": "https://github.com/notofonts/test/releases/tag/NotoSerifTest-v1.000",
-     "version": "v1.000"
-    }
-   }
-  },
-  "families_count": 2,
-  "gh_url": "https://notofonts.github.io/test",
-  "has_releases": true,
-  "issue_count": 0,
-  "issues": [],
-  "repo_url": "https://www.github.com/notofonts/test",
-  "tier": 5,
-  "title": "Noto Test (ONLY FOR TESTING)"
- },
  "thaana": {
   "families": {
    "Noto Sans Thaana": {
