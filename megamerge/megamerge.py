@@ -52,7 +52,7 @@ def megamerge(newname, base_font, tier_predicate, banned, modulation):
 
 
 for modulation in ["Sans", "Serif"]:
-    banned = ["duployan", "latin-greek-cyrillic", "sign-writing", "test"]
+    banned = ["duployan", "latin-greek-cyrillic", "sign-writing"]
     if modulation == "sans":
         banned.append("devanagari")  # Already included
     megamerge(f"Noto {modulation} Living", 
