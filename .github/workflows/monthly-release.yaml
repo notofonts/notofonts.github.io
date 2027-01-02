@@ -22,11 +22,17 @@ jobs:
           tag_prefix: 'noto-monthly-release-'
           tag_template: 'yyyy.mm.i'
 
-      - name: Create Release
-        uses: actions/create-release@v1
+      - name: Create release archive
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          tag_name: ${{ steps.generate_release_tag.outputs.next_release_tag }}
-          release_name: Noto Monthly Release ${{ steps.generate_release_tag.outputs.next_release_tag }}
-          body: Monthly Noto release for downstream distributions
+          TAG: ${{ steps.generate_release_tag.outputs.next_release_tag }}
+        run: git archive --format=tar --prefix="notofonts.github.io-${TAG}/" "$GITHUB_SHA" | xz -T0 -9 > "${TAG}.tar.xz"
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.generate_release_tag.outputs.next_release_tag }}
+        run: |
+          gh release create "$TAG" "${TAG}.tar.xz" \
+                            --target "$GITHUB_SHA" \
+                            --title "Noto Monthly Release $TAG" \
+                            --notes "Monthly Noto release for downstream distributions"
